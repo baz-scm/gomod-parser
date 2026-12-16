@@ -2,7 +2,7 @@
 name = "gomod-parser"
 version = "0.6.0"
 edition = "2021"
-rust-version = "1.65" # MSRV
+rust-version = "1.71" # MSRV
 
 description = "Simple go.mod parser"
 keywords = ["gomod"]
