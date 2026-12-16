@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1](https://github.com/baz-scm/gomod-parser/compare/v0.6.0...v0.6.1) (2026-12-16)
+
+
+### 🐛 Bug Fixes
+
+* Quoted module and file paths keep their quotes ([#55](https://github.com/baz-scm/gomod-parser/issues/55)) ([3dae436](https://github.com/baz-scm/gomod-parser/commit/3dae436b51ed8c5dc8e41213334557d9671b0cc4))
+* stop a require version at a glued // comment ([#52](https://github.com/baz-scm/gomod-parser/issues/52)) ([8e4df2e](https://github.com/baz-scm/gomod-parser/commit/8e4df2ecdbfb535a0559396d1057737bf307a476))
+
 ## [0.6.0](https://github.com/baz-scm/gomod-parser/compare/v0.5.3...v0.6.0) (2026-10-01)
 
 
